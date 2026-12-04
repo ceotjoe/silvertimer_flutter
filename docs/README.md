@@ -28,3 +28,4 @@ for decisions that were already in place.
 | [0009](adr/0009-branching-and-merge-policy.md) | Short-lived branches, squash merges, required CI |
 | [0010](adr/0010-supply-chain-pinning.md) | Pin actions and toolchains; Dependabot for updates |
 | [0011](adr/0011-flutter-3-50-and-material-ui.md) | Flutter 3.50 and the extracted Material/Cupertino packages |
+| [0012](adr/0012-android-compile-sdk-37.md) | Android compileSdk 37 for flutter_local_notifications 23 |

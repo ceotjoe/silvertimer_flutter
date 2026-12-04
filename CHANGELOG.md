@@ -6,6 +6,9 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+- `flutter_local_notifications` 22.3.3 → 23.0.4. Android now compiles against API 37 (`compileSdk = 37`), which the plugin and `androidx.core` 1.19 require; `minSdk` and `targetSdk` are unchanged (ADR 0012).
+
 ## [2.4.2] - 2026-11-16
 
 Maintenance release: Flutter SDK and dependency updates, CI and artwork; no changes to app behaviour.
