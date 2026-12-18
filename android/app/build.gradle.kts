@@ -9,7 +9,9 @@ plugins {
 
 android {
     namespace = "com.it_web_service.silvertimer"
-    compileSdk = flutter.compileSdkVersion
+    // flutter_local_notifications 23 and androidx.core 1.19 need compileSdk 37; Flutter 3.50 defaults
+    // to 36. Go back to flutter.compileSdkVersion once it is 37 or later (ADR 0012).
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
