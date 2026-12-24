@@ -109,18 +109,18 @@ packages:
     dependency: transitive
     description:
       name: build
-      sha256: "8a5c5761af8e31748bba3c82f68925ace40f3225c3eea25be9beb57eca7cd7a8"
+      sha256: "50df3d1558953a0d936401c1687cc41dbc039f9132f538c7bcb2aac2a580ae7f"
       url: "https://pub.dev"
     source: hosted
-    version: "4.0.11"
+    version: "5.0.0"
   build_config:
     dependency: transitive
     description:
       name: build_config
-      sha256: d466ed2dc9c6cd1d169948879b84ee061eb5e22c64a7c6089879c6296d272a8d
+      sha256: "4703a785fbc3c266c5c7518589d0863f6a05078ee33f7ca5aa4b87a56f1cedd2"
       url: "https://pub.dev"
     source: hosted
-    version: "1.3.3"
+    version: "1.4.0"
   build_daemon:
     dependency: transitive
     description:
@@ -133,10 +133,10 @@ packages:
     dependency: "direct dev"
     description:
       name: build_runner
-      sha256: "6feadd32d90a68253c1f7b4fcff76adb4b41ad32a53f8bad835dc65f01ac9dc5"
+      sha256: "0a1f99cc630ab049f469369eec077635b28bab29e8d053bde61c8ad0c9b67d65"
       url: "https://pub.dev"
     source: hosted
-    version: "2.16.2"
+    version: "2.17.2"
   built_collection:
     dependency: transitive
     description:
@@ -237,10 +237,10 @@ packages:
     dependency: "direct main"
     description:
       name: cupertino_ui
-      sha256: c3eaf7f5bdfee36deb0b14a4cbf7602f1b6b8d8b8576b81f38fc08c25881c94c
+      sha256: "97e193a476a8aae209594f9378dfffe4912ab9a4fe9616a8caacdcb788a8133f"
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.7"
+    version: "1.1.8"
   dart_style:
     dependency: transitive
     description:
@@ -261,18 +261,18 @@ packages:
     dependency: "direct main"
     description:
       name: drift
-      sha256: "3eafa443c385724806a8648129583b4b140b7472f3feb6d1f321bdcf0fc853d4"
+      sha256: "3b39fd2295fde089c0f7d7d5798ff53b75eea8155c808d9b37a345a1c0123f8d"
       url: "https://pub.dev"
     source: hosted
-    version: "2.35.4"
+    version: "2.36.0"
   drift_dev:
     dependency: "direct dev"
     description:
       name: drift_dev
-      sha256: "9a0fc61d9c32f4edf7d7b239a41ef00de4dc85634aaf9bbf6fbd80b924415671"
+      sha256: ebf92abb3b5eea78f9d39c7bcb69f824d70368173ec437f9b7dea69ac8a786ff
       url: "https://pub.dev"
     source: hosted
-    version: "2.35.3"
+    version: "2.36.0"
   drift_flutter:
     dependency: "direct main"
     description:
@@ -351,10 +351,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_local_notifications
-      sha256: "2b7579556c117b535ef83835798a7f3c4003dc892a888a4a99f2107bca7b6675"
+      sha256: cc29d7a6fd2487ae9e62f8f8bfe1a57a38cf7fa929b15bcbf6caed760c07829f
       url: "https://pub.dev"
     source: hosted
-    version: "23.0.4"
+    version: "23.2.0"
   flutter_local_notifications_linux:
     dependency: transitive
     description:
@@ -375,18 +375,18 @@ packages:
     dependency: transitive
     description:
       name: flutter_local_notifications_web
-      sha256: ef117694fbfcd82308ab0e324cfc9282fa50c192e24ec54a58173ae327ebc544
+      sha256: "6643bc279ad092f27e1cbb036efd38de7e836709a679cbd876f7dda65ab9f278"
       url: "https://pub.dev"
     source: hosted
-    version: "2.0.0"
+    version: "2.1.1"
   flutter_local_notifications_windows:
     dependency: transitive
     description:
       name: flutter_local_notifications_windows
-      sha256: "8e80ac29433c71e267493b397457e3a8430c5c1d9c76bb58a6971c016cdba3d7"
+      sha256: b020302f4163596b3896284e9b92832bb18b3cf66d38f18d563a9c341c9e7e55
       url: "https://pub.dev"
     source: hosted
-    version: "4.0.1"
+    version: "4.1.0"
   flutter_localizations:
     dependency: "direct main"
     description: flutter
@@ -451,10 +451,10 @@ packages:
     dependency: "direct main"
     description:
       name: go_router
-      sha256: d4105f50c438c37d0d1372b1fbf1617fe9be398b559fa29d2067756ebbd42b69
+      sha256: e6a22be350fee0b36b17cbb9f786fec804d314b9187149353877a575ef25ef2c
       url: "https://pub.dev"
     source: hosted
-    version: "18.1.4"
+    version: "18.2.1"
   graphs:
     dependency: transitive
     description:
@@ -624,10 +624,10 @@ packages:
     dependency: "direct main"
     description:
       name: material_ui
-      sha256: a6b19012df437a356cbc01f8ea22a105e07194c47c9a6009da0032a0ce35c4ab
+      sha256: "78e38fa3f51c5210da9f4880a5ced6104286d03bec9852bc36339f204e80c626"
       url: "https://pub.dev"
     source: hosted
-    version: "1.11.1"
+    version: "1.14.0"
   meta:
     dependency: transitive
     description:
@@ -648,10 +648,10 @@ packages:
     dependency: "direct dev"
     description:
       name: mockito
-      sha256: "6c1970612452260366064d4df80fdb3eece1ec5e52610ae34a0e51f2f3d8e64f"
+      sha256: ed189b76368e6e7a4eab540a06451b4406fe9eade4c2bfe07c3db327eac67b3f
       url: "https://pub.dev"
     source: hosted
-    version: "5.8.1"
+    version: "5.9.1"
   native_toolchain_c:
     dependency: transitive
     description:
@@ -941,10 +941,10 @@ packages:
     dependency: transitive
     description:
       name: source_gen
-      sha256: a603f1fb984a7391ae5978d1b92bfaaa08b350dca5c825256f925818f7943bf5
+      sha256: "833ea7d15b5be79949d3d6c077da0267a0bd93c16897b36a771395a91e63086e"
       url: "https://pub.dev"
     source: hosted
-    version: "4.2.4"
+    version: "4.3.1"
   source_helper:
     dependency: transitive
     description:
@@ -989,10 +989,10 @@ packages:
     dependency: transitive
     description:
       name: sqlparser
-      sha256: "772bb2f6f5bce0631a60f26b57d6e8882e1105c22345b05c163ee6ee5d7ba32d"
+      sha256: "8ee0cb620ec837a7da200ea55ffd618b19a0090d6e007fbad20122bed6c01de2"
       url: "https://pub.dev"
     source: hosted
-    version: "0.45.0"
+    version: "0.46.0"
   stack_trace:
     dependency: transitive
     description:
